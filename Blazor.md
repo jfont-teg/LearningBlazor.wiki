@@ -14,7 +14,7 @@ Arxius públics i estàtics
 ## _Imports.razor
 Usings comuns. Aplica a la carpeta on és i **totes les subcarpetes**.
 
-## Estructura (repassar-ho!!)
+## Estructura (!!!)
 Utilitzar Feature Folders i als components enrutables posar-hi el sufix **Page**.
 
 # Layouts
@@ -28,7 +28,7 @@ Components -> PascalCase. HTML -> minúscules.
 Fer crides REST a l'inici del component -> override `OnInitializedAsync`
 
 ## Paràmetres
-`[Parameter, EditorRequired]`
+`[Parameter, EditorRequired]`. Si són Required el millor és utilitzar `= default!;`
 
 # Routing
 Posar al principi del component @page "..."
